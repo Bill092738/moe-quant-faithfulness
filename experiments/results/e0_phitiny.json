@@ -1,0 +1,16 @@
+{
+ "self_pin_BF16_max_abs_diff": 0.0,
+ "self_pin_W4_max_abs_diff": 0.0,
+ "wrong_pin_max_abs_diff": 62.9375,
+ "reversible_bit_identical": true,
+ "identity_interchange_max_abs_diff": 0.0,
+ "replay_max_abs_diff": 0.0,
+ "layer": 15,
+ "passed": true,
+ "model": "phitiny",
+ "n_quantizable_tensors": {
+  "attn": 128,
+  "expert": 64,
+  "router": 32
+ }
+}

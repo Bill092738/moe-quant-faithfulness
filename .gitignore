@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# run logs (written by scripts/)
+experiments/logs/
+
+# the report: only the PDF is tracked, its LaTeX source stays local
+/report/*
+!/report/Report.pdf
+*.tex
+*.bib
+*.sty
+*.cls
+*.bst
+*.bbl
+*.blg
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.log
+
+# coding agents and private notes
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.cursor/
+.aider*
+/notes/
+
+# local files
+.env
+.DS_Store
+.vscode/
+.idea/

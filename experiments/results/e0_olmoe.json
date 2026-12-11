@@ -1,0 +1,16 @@
+{
+ "self_pin_BF16_max_abs_diff": 0.0,
+ "self_pin_W4_max_abs_diff": 0.0,
+ "wrong_pin_max_abs_diff": 29.40625,
+ "reversible_bit_identical": true,
+ "identity_interchange_max_abs_diff": 0.0,
+ "replay_max_abs_diff": 0.0,
+ "layer": 7,
+ "passed": true,
+ "model": "olmoe",
+ "n_quantizable_tensors": {
+  "attn": 64,
+  "expert": 32,
+  "router": 16
+ }
+}
