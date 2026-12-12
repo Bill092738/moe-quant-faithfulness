@@ -42,8 +42,9 @@ conda env create -f environment.yml
 conda activate moe-quant-faithfulness
 ```
 
-Keep `transformers` in the range given in `environment.yml`: the code patches the MoE routers, and version 5.21 changed
-the interface of the Granite router. The other packages are not pinned.
+`transformers` is pinned to 5.19.0, the version of the published runs: the code patches the MoE routers, and version
+5.21 changed the interface of the Granite router (5.18 to 5.20 also work). The other packages are not pinned;
+`environment.yml` lists the versions of the published runs.
 
 The OLMoE experiments need one GPU with 16 GB of memory (the BF16 weights take 12.9 GiB) and about 24 GB of free CPU
 RAM, because a copy of the full-precision weights is kept there to switch between bit-widths. Models and WikiText-2 are

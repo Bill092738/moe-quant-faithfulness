@@ -12,6 +12,8 @@ Seeds [0, 1, 2]; best-of-3 DAS restarts, rank 8, 4 epochs; commits ['53d3060', '
 | H1 at W3 (all sites) | supported | | | |
 | H2 at W3 | refuted | refuted | refuted | refuted |
 | H2' at W3 | supported | supported | supported | supported |
+| H1 at W4, held-out templates/names (bar I_BB >= 60) | inconclusive | | | |
+| H1 at W3, held-out templates/names (bar I_BB >= 60) | supported | | | |
 | H3 at W4 | inconclusive | inconclusive | inconclusive | inconclusive |
 
 ## H1: transfer

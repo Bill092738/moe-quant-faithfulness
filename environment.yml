@@ -1,8 +1,9 @@
 # conda env create -f environment.yml && conda activate moe-quant-faithfulness
 #
-# The exact versions behind the published results were not recorded, so only transformers is constrained:
-# experiments/qmoe.py replaces the forward pass of the MoE routers, and transformers 5.21 changed what the Granite
-# router returns. 5.18.0 to 5.20.2 were tested with small random models of all three architectures.
+# transformers is pinned to the version of the published runs: experiments/qmoe.py replaces the forward pass of the
+# MoE routers, and transformers 5.21 changed what the Granite router returns. 5.18.0 to 5.20.2 also work (tested with
+# small random models of all three architectures, and 5.20.2 with torch 2.15.0 reproduced E0 and E6 bit for bit).
+# The published runs used Python 3.13, torch 2.14.1, transformers 5.19.0, numpy 2.5.4, scipy 1.18.1, matplotlib 3.11.2.
 #
 # torch comes from PyPI: on Linux the default wheel includes CUDA. If your driver needs another CUDA build, or the
 # machine has no GPU, install torch first as described on https://pytorch.org/get-started/locally/
@@ -19,6 +20,6 @@ dependencies:
   - matplotlib-base
   - pip:
       - torch
-      - transformers>=5.18,<5.21
+      - transformers==5.19.0
       - accelerate
       - datasets

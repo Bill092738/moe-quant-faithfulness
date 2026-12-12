@@ -6,7 +6,9 @@
  ],
  "verdicts": {
   "H1_W4": "supported",
-  "H1_W3": "supported"
+  "H1_W3": "supported",
+  "H1_heldout_W4": "inconclusive",
+  "H1_heldout_W3": "supported"
  },
  "sites": {
   "L8:s2end": {
@@ -148,8 +150,10 @@
      ],
      "equivalent": false,
      "p_tost": 1.0,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 1.0000000000000009
    },
    "W3": {
     "QQ": 64.4684979605845,
@@ -283,8 +287,10 @@
      ],
      "equivalent": false,
      "p_tost": 0.9987,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 0.458333333333331
    },
    "bf16_second": 76.88477632430006,
    "floor_minus_BB": {
@@ -660,8 +666,10 @@
      ],
      "equivalent": false,
      "p_tost": 1.0,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 1.0000000000000009
    },
    "W3": {
     "QQ": 64.09250043633665,
@@ -795,8 +803,10 @@
      ],
      "equivalent": false,
      "p_tost": 0.9999,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 0.458333333333331
    },
    "bf16_second": 74.2894312663443,
    "floor_minus_BB": {
@@ -1172,8 +1182,10 @@
      ],
      "equivalent": false,
      "p_tost": 0.9976,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 1.0000000000000009
    },
    "W3": {
     "QQ": 72.72560071456543,
@@ -1307,8 +1319,10 @@
      ],
      "equivalent": false,
      "p_tost": 0.9987,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 0.458333333333331
    },
    "bf16_second": 82.8578803865576,
    "floor_minus_BB": {
@@ -1684,8 +1698,10 @@
      ],
      "equivalent": false,
      "p_tost": 1.0,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0
+    },
+    "heldout_delta_acc": 1.0000000000000009
    },
    "W3": {
     "QQ": 66.15676145805375,
@@ -1819,8 +1835,10 @@
      ],
      "equivalent": false,
      "p_tost": 0.6749,
-     "n_boot_finite": 10000
-    }
+     "n_boot_finite": 10000,
+     "p_holm": 0.0456
+    },
+    "heldout_delta_acc": 0.458333333333331
    },
    "bf16_second": 80.3877309467552,
    "floor_minus_BB": {

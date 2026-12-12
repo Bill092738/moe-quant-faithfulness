@@ -1,4 +1,4 @@
-# Auxiliary model (Granite), forward-only: IOI screening and IOI-position route flips
+# Auxiliary model (Granite-3.1-1B-A400M), forward-only: IOI screening and IOI-position route flips
 
 Not part of the main analysis; the hypothesis tests use OLMoE-1B-7B only.
 
@@ -22,7 +22,7 @@ Silent-flip share: among prompts answered correctly by both BF16 and the conditi
 ## E2 screening criteria (reported only, no decision depends on them)
 
 - BF16 accuracy >= 90%: **yes** (99.8%)
-- W4 flip rate >= 10% on IOI positions: **yes** (max over layers 60.7%, mean 42.4%; Granite has no selected sites, so the max over layers stands in for the candidate layers)
+- W4 flip rate >= 10% on IOI positions: **yes** (max over layers 60.7%, mean 42.4%; Granite-3.1-1B-A400M has no selected sites, so the max over layers stands in for the candidate layers)
 
 ## Per layer at W4 (S2..final)
 
