@@ -11,6 +11,7 @@ experiments/logs/
 # the report: only the PDF is tracked, its LaTeX source stays local
 /report/*
 !/report/Report.pdf
+!/report/AI_Usage_Record.md
 *.tex
 *.bib
 *.sty
